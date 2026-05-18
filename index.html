@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 인증 참여기업 모집 — 산업 디지털 전환 적합성 인증 및 실증 기반 구축사업</title>
+  <meta name="description" content="KOIIA × KTL 산업 디지털 전환 적합성 인증 및 실증 기반 구축사업 참여기업 공개 모집">
+
+  <!-- 소셜 공유 메타 (카카오톡 등에서 미리보기) -->
+  <meta property="og:title" content="AI 인증 참여기업 모집">
+  <meta property="og:description" content="머신러닝 성능, AI 시스템 품질평가·신뢰성 인증 희망 기업 모집">
+  <meta property="og:image" content="poster.png">
+  <meta property="og:type" content="website">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #EAF1F8;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+      color: #1A3A6E;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 12px;
+    }
+
+    /* 포스터 + 이미지맵 컨테이너 - 반응형 핵심 */
+    .poster-container {
+      position: relative;
+      width: 100%;
+      line-height: 0;
+    }
+    .poster-container img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    /* 버튼 영역 - 백분율로 위치 지정해 반응형 자동 대응 */
+    .btn-overlay {
+      position: absolute;
+      left: 6.87%;
+      top: 85.43%;
+      width: 85.80%;
+      height: 4.97%;
+      cursor: pointer;
+      border-radius: 999px;
+      transition: background 0.15s, transform 0.05s;
+      background: rgba(255, 255, 255, 0);
+    }
+    .btn-overlay:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+    .btn-overlay:active {
+      transform: scale(0.99);
+      background: rgba(255, 255, 255, 0.25);
+    }
+    /* 스크린리더용 텍스트 */
+    .sr-only {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* 푸터 */
+    .footer {
+      margin-top: 16px;
+      padding: 18px 20px;
+      background: #fff;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #4a5568;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .footer a {
+      color: #1A3A6E;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .footer a:hover { text-decoration: underline; }
+    .divider {
+      margin: 8px 0;
+      color: #cbd5e0;
+    }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- 포스터 + 클릭 가능한 버튼 영역 -->
+    <div class="poster-container">
+      <img src="poster.png" alt="AI 인증 참여기업 모집 공고 — 산업 디지털 전환 적합성 인증 및 실증 기반 구축사업">
+
+      <!-- 포스터 내 '참여 신청서 다운로드' 버튼 위치에 투명 클릭 영역 배치 -->
+      <a
+        href="application.hwpx"
+        download="산업_AI인증_시험평가_신청서.hwpx"
+        class="btn-overlay"
+        aria-label="참여 신청서 다운로드"
+      >
+        <span class="sr-only">참여 신청서 다운로드</span>
+      </a>
+    </div>
+
+    <!-- 보조 정보 영역 -->
+    <div class="footer">
+      📧 문의: <a href="mailto:jieun.lim@koiia.or.kr">jieun.lim@koiia.or.kr</a>
+      <div class="divider">·</div>
+      신청서 다운로드 후 위 이메일로 제출해 주세요.
+    </div>
+  </main>
+</body>
+</html>
